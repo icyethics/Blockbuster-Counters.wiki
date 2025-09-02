@@ -28,12 +28,15 @@ Counters need two sprites, by default, as they are assumed to be able to be appl
 Class prefix: 'counter'
 
 - **Required Parameters:**
--- 'key'
--- 'loc_txt' or localization entry
+> - 'key'
+> - 'loc_txt' or localization entry
+
 - **Optional parameters** _(defaults)_:
--- 'atlas = 'blockbuster_counters', pos = { x = 0, y = 0 }'
--- 'config = {cap = 99}, no_collection, prefix_config'
--- 'discovered = false'
+> - 'atlas = 'blockbuster_counters', pos = { x = 0, y = 0 }'
+> - 'config = {cap = 99}, no_collection, prefix_config'
+> - 'discovered = false'
+> - 'joker_only = false'
+> - 'pcard_only = false'
 
 Counters will never increase their value beyond 99. Add a cap variable to the config and set it to a value of choice (below 99) to use it as the new maximum value.
 
