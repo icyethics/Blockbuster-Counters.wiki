@@ -6,28 +6,32 @@ The API mod provides 14 Counters when installed. Internally, these counters are 
 - Detrimental Counters, which are counters that provide a negative effect to the player.
 - Status Effect Counters, which are counters that provide a negative effect to the player that is themed around some common trope from video games or an elemental affliction. 
 
+***
+
 The currently provided counters are:
+
+
 Score Counters (3 Counters):
-Mult Counters (counter_mult) - +1 Mult per Counter. Ticks down by 1.
-Chip Counters (counter_chip) - +5 Chips per Counter. Ticks down by 1.
-xMult Counters (counter_xmult) - x0.1 Mult per Counter. Ticks down by 1.
+- Mult Counters (counter_mult) - +1 Mult per Counter. Ticks down by 1.
+- Chip Counters (counter_chip) - +5 Chips per Counter. Ticks down by 1.
+- xMult Counters (counter_xmult) - x0.1 Mult per Counter. Ticks down by 1.
 
 Beneficial Counters (3 Counters):
-Retrigger Counters (counter_retrigger) - Retrigger once per Counter. Ticks down by 1 (Only available if Joker retriggers are enabled)
-Investment Counters (counter_investment) - Lose $1 per Counter when applied. Earn $1 per Counter. Ticks down by 1.
-Money Counters (counter_money) - Earn $1 per Counter. Ticks down by 1.
+- Retrigger Counters (counter_retrigger) - Retrigger once per Counter. Ticks down by 1 (Only available if Joker retriggers are enabled)
+- Investment Counters (counter_investment) - Lose $1 per Counter when applied. Earn $1 per Counter. Ticks down by 1.
+- Money Counters (counter_money) - Earn $1 per Counter. Ticks down by 1.
 
 Detrimental Counters (3 Counters):
-Poison Counters (counter_poison) - Lose 5% of current Mult and Chips per Counter. Ticks down by 1.
-Stun Counters (counter_stun) - Card is debuffed while it has any Counters. Ticks down by 1 each Hand.
-Debt Counters (counter_debt) - Lose $1 per Counter. Ticks down by 1. 
+- Poison Counters (counter_poison) - Lose 5% of current Mult and Chips per Counter. Ticks down by 1.
+- Stun Counters (counter_stun) - Card is debuffed while it has any Counters. Ticks down by 1 each Hand.
+- Debt Counters (counter_debt) - Lose $1 per Counter. Ticks down by 1. 
 
 Status Effect Counters (6 Counters):
-Burn Counters (counter_burn) - 1 in 10 chance to self Destruct per Counter. Ticks up by 1.
-Frost Counters (counter_frost) - Halves given score while this has any Counters. Ticks Down by 1.
-Paralysis Counters (counter_paralysis) - 1 in 10 chance to not trigger per Counter. Ticks down by 1.
-Drowsy Counters (counter_drowsy) - 1 in 10 chance per Counter to convert all Counters into Sleep Counters. Ticks up by 1.
-Sleep Counters (counter_sleep) - Card is debuffed while it has any Counters. Ticks down by 1 each Hand. 1 in Total Counters chance to clear all Counters.
+- Burn Counters (counter_burn) - 1 in 10 chance to self Destruct per Counter. Ticks up by 1.
+- Frost Counters (counter_frost) - Halves given score while this has any Counters. Ticks Down by 1.
+- Paralysis Counters (counter_paralysis) - 1 in 10 chance to not trigger per Counter. Ticks down by 1.
+- Drowsy Counters (counter_drowsy) - 1 in 10 chance per Counter to convert all Counters into Sleep Counters. Ticks up by 1.
+- Sleep Counters (counter_sleep) - Card is debuffed while it has any Counters. Ticks down by 1 each Hand. 1 in Total Counters chance to clear all Counters.
 
 # Using Counters in your Mod. 
 
