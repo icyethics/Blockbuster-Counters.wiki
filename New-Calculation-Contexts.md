@@ -43,9 +43,8 @@ if context.bb_counter_incremented then
 
 This context is used whenever an existing counter is removed from an object
 ```lua
-if context.bb_counter_incremented then
+if context.bb_counter_removed then
 {
-   bb_counter_removed = true, 
    card = self, 
    counter_type = self.counter, 
    removal_method = removal_method or "unknown"
