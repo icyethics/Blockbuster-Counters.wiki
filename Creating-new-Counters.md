@@ -37,8 +37,19 @@ Class prefix: 'counter'
 > - 'discovered = false'
 > - 'joker_only = false'
 > - 'pcard_only = false'
+> - 'counter_class = {}'
 
 Counters will never increase their value beyond 99. Add a cap variable to the config and set it to a value of choice (below 99) to use it as the new maximum value.
+
+The counter_class table allows you to add counters to specific pools that can be interacted with. The base mod adds the following classes:
+
+'beneficial' > Any counters that have purely positive effects
+'neutral' > Any counters with an effect that isn't purely positive or negative
+'detrimental' > Any counters that have purely negative effects
+'status' > any counter who's effect can be seen as a status effect
+'score' > any counters that directly give score
+'economy' > any counter that interacts with the game's economy
+'debuff' > any counter that debuffs the parent card in some way
 
 ## API methods
 - 'calculate(self, card, context)'
